@@ -1,16 +1,31 @@
-# React + Vite
+# ✅ Modern Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 
-Currently, two official plugins are available:
+A sleek and efficient task management application. This project focuses on a clean user experience, fast performance with Vite, and a fully responsive layout using Bootstrap.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📺 Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Todo App Demo](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHp5Z3ZueXZueXZueXZueXZueXZueXZueXZueXZueXZueXZueZ3BpZCI9&ep=v1_gifs_search&rid=giphy.gif&ct=g)
+> *Note: Record a quick GIF of your task list in action and swap this link!*
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* **⚡ Vite Powered:** Enjoy near-instant server start and lightning-fast Hot Module Replacement (HMR).
+* **📱 Responsive Design:** Looks great on everything from iPhones to 4K monitors thanks to Bootstrap's grid system.
+* **🛠️ Task Management:** Add, delete, and toggle task completion with a smooth React-driven interface.
+* **🎨 Clean UI:** Uses modern CSS and Bootstrap components for a professional look and feel.
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repo**
+   ```bash
+   git clone [https://github.com/cherryyob/TodoApp.git](https://github.com/cherryyob/TodoApp.git)
